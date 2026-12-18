@@ -6,4 +6,4 @@ Code to reproduce symbolic and numerical experiments from:
 in unconstrained convex optimization." To appear in Acta Numerica.
 
 
-**LLM statement.** LLMs were used to generate the numerical experiments and to uniformize the symbolic notebooks. 
+**LLM statement.** LLMs were used to generate the numerical experiments and pictures, as well as to uniformize the symbolic notebooks. 
